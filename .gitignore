@@ -9,8 +9,8 @@ jspm_packages/
 .env.local
 .env.*.local
 .html
-.sajibkhan.txt
-.sajibkhan.html
+sajibkhan.txt
+sajibkhan.html
 
 # Logs
 logs
